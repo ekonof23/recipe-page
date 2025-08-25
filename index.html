@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Recipe Page</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Outfit', sans-serif; }
+    h1, h2, h3 { font-family: 'Young Serif', serif; }
+  </style>
+</head>
+<body class="bg-stone-100 text-stone-900 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-rose-400 via-rose-500 to-rose-600 text-white p-8 rounded-b-3xl shadow-lg text-center mb-8">
+    <h1 class="text-3xl md:text-4xl font-serif mb-2">Simple Omelette Recipe</h1>
+    <p class="text-base md:text-lg max-w-2xl mx-auto">
+      An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+    </p>
+  </header>
+
+  <main class="flex-grow px-4 md:px-8 lg:px-16 space-y-8">
+
+    <!-- Preparation Time (Full width) -->
+    <section class="bg-white shadow-lg rounded-xl p-6 flex items-center space-x-4 hover:scale-105 transform transition">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <div>
+        <h2 class="text-2xl font-serif mb-2 text-rose-600">Preparation Time</h2>
+        <ul class="list-disc list-inside space-y-1 text-stone-700">
+          <li>Total: Approximately 10 minutes</li>
+          <li>Preparation: 5 minutes</li>
+          <li>Cooking: 5 minutes</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Grid: Ingredients & Nutrition -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- Ingredients Card -->
+      <section class="bg-gradient-to-r from-white to-stone-50 shadow-lg rounded-xl p-6 flex items-start space-x-4 hover:scale-105 transform transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-rose-500 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2l4 4-4 4-4-4 4-4zm0 18l4-4-4-4-4 4 4 4z" />
+        </svg>
+        <div>
+          <h2 class="text-2xl font-serif mb-2 text-rose-600">Ingredients</h2>
+          <ul class="list-disc list-inside space-y-1 text-stone-700">
+            <li>2-3 large eggs</li>
+            <li>Salt, to taste</li>
+            <li>Pepper, to taste</li>
+            <li>1 tablespoon of butter or oil</li>
+            <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Nutrition Card -->
+      <section class="bg-gradient-to-r from-white to-stone-50 shadow-lg rounded-xl p-6 flex items-start space-x-4 hover:scale-105 transform transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-rose-500 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h18v18H3V3z" />
+        </svg>
+        <div class="w-full">
+          <h2 class="text-2xl font-serif mb-2 text-rose-600">Nutrition</h2>
+          <p class="mb-2 text-stone-700">Nutritional values per serving without additional fillings:</p>
+          <table class="w-full border border-stone-600 border-collapse text-left">
+            <tr class="bg-stone-200">
+              <th class="border border-stone-600 p-2">Calories</th>
+              <td class="border border-stone-600 p-2">277 kcal</td>
+            </tr>
+            <tr>
+              <th class="border border-stone-600 p-2">Carbs</th>
+              <td class="border border-stone-600 p-2">0 g</td>
+            </tr>
+            <tr class="bg-stone-200">
+              <th class="border border-stone-600 p-2">Protein</th>
+              <td class="border border-stone-600 p-2">20 g</td>
+            </tr>
+            <tr>
+              <th class="border border-stone-600 p-2">Fat</th>
+              <td class="border border-stone-600 p-2">22 g</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Instructions Card (Full width) -->
+    <section class="bg-gradient-to-r from-white to-stone-50 shadow-lg rounded-xl p-6 hover:scale-105 transform transition">
+      <h2 class="text-2xl font-serif mb-4 flex items-center space-x-2 text-rose-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-rose-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m-6-8h6m-2 12H5a2 2 0 01-2-2V7a2 2 0 012-2h5l2-2 2 2h5a2 2 0 012 2v7" />
+        </svg>
+        <span>Instructions</span>
+      </h2>
+      <ol class="space-y-4">
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and pepper until well mixed. You can add a tablespoon of water or milk for a fluffier texture.
+        </li>
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Heat the pan:</strong> Place a non-stick frying pan over medium heat and add butter or oil.
+        </li>
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Cook the omelette:</strong> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.
+        </li>
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Add fillings (optional):</strong> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.
+        </li>
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Fold and serve:</strong> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.
+        </li>
+        <li class="bg-stone-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+          <strong>Enjoy:</strong> Serve hot, with additional salt and pepper if needed.
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm p-6 mt-6 bg-white rounded-t-3xl shadow-inner">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="text-rose-600 font-semibold">Frontend Mentor</a>. 
+    Coded by <a href="#" class="text-rose-600 font-semibold">Eko Nofiyanto</a>.
+  </footer>
+
+</body>
+</html>
